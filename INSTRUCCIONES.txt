@@ -1,0 +1,13 @@
+PLAN ZEPP - SEMANA GIMNASIO
+
+Sube los 4 JSON a la raíz de tu repositorio público:
+lacajadegrillostattoo-dotcom/reclamaciones-vba
+
+Después abre cada plantilla en Zepp usando los enlaces indicados por ChatGPT.
+Los huecos con actionType 0 aparecerán como "Elegir entrenamiento".
+Entra en cada hueco y selecciona manualmente el ejercicio correcto, siguiendo el orden de la NOTA.
+
+IMPORTANTE:
+- El lunes ya lleva preseleccionado el ejercicio Smith conocido por Zepp.
+- Series, repeticiones y descansos ya están montados.
+- Solo tienes que elegir el ejercicio en los huecos vacíos y guardar.
